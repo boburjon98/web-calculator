@@ -1,0 +1,67 @@
+:root {
+  --bg: #111827;
+  --panel: #1f2937;
+  --key: #374151;
+  --accent: #f59e0b;
+  --text: #f9fafb;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at top, #1e293b, #020617 70%);
+  color: var(--text);
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  text-align: center;
+  opacity: 0.85;
+}
+
+.calc {
+  width: min(320px, 92vw);
+  background: var(--panel);
+  border-radius: 18px;
+  padding: 1rem;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.35);
+}
+
+#display {
+  background: #0b1220;
+  border-radius: 12px;
+  padding: 1rem 1.1rem;
+  font-size: 2rem;
+  text-align: right;
+  margin-bottom: 0.85rem;
+  overflow: hidden;
+  min-height: 3.2rem;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.55rem;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  background: var(--key);
+  color: var(--text);
+  font: inherit;
+  font-size: 1.15rem;
+  padding: 0.9rem 0;
+  cursor: pointer;
+}
+
+button[data-op], button[data-act="eq"] { background: var(--accent); color: #111; font-weight: 600; }
+button.wide { grid-column: span 2; }
+button:active { transform: scale(0.97); }
