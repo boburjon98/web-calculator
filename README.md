@@ -1,4 +1,6 @@
-# web-calculator
+﻿# web-calculator
+
+**[Live demo](https://boburjon98.github.io/web-calculator/)** · Browser calculator
 
 Keyboard-friendly browser calculator. No frameworks, no build step.
 
