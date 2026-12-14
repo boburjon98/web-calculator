@@ -1,11 +1,20 @@
 # web-calculator
 
-Plain browser calculator. No framework.
+Keyboard-friendly browser calculator. No frameworks, no build step.
 
 ![preview](preview.png)
 
-Open `index.html` or:
+## Features
+
+- Basic arithmetic + decimals
+- Clear / backspace
+- Responsive layout
+- MIT license · GitHub Pages workflow
+
+## Run
 
 ```bash
 python -m http.server 5173
 ```
+
+Deploy: **Settings → Pages → GitHub Actions**.
